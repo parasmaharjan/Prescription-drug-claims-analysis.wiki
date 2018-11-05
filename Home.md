@@ -11,11 +11,11 @@ Github: https://github.com/parasmaharjan/Prescription-drug-claims-analysis
 * Tableau
 * Excel
 * HTML, CSS and JS
+* XAMPP server
 
 ## Requirements:
 * pandas `pip3 install pandas`
 * plotly `pip3 install plotly`
 * MATLAB Neural Network library
-
 
 
